@@ -18,3 +18,26 @@
 .zoom-icon svg{width:16px;height:16px;stroke-width:1.5}
 /* The circular backdrop needs no rotation: rotating its box would overflow small screens. */
 .hero-orbit,.hero-orbit:after{transform:none}
+
+.product-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+.product-thumbnail {
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--lilac);
+  cursor: zoom-in;
+}
+.product-thumbnail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 65%;
+}
